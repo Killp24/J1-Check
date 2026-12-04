@@ -19,3 +19,7 @@ id,date,kickoff,home,away,status,state,detail
 401877504,2026-12-13,2026-12-13T06:00Z,Avispa Fukuoka,FC Tokyo,STATUS_SCHEDULED,pre,Scheduled
 401877518,2026-12-13,2026-12-13T06:00Z,Nagoya Grampus,Mito,STATUS_SCHEDULED,pre,Scheduled
 401877508,2026-12-13,2026-12-13T06:00Z,Urawa Reds,Kawasaki Frontale,STATUS_SCHEDULED,pre,Scheduled
+401877526,2026-12-16,2026-12-16T10:00Z,Gamba Osaka,Kashiwa Reysol,STATUS_SCHEDULED,pre,Scheduled
+401877544,2026-12-16,2026-12-16T10:00Z,Kashima Antlers,Machida,STATUS_SCHEDULED,pre,Scheduled
+401877501,2026-12-19,2026-12-19T04:00Z,Chiba,Cerezo Osaka,STATUS_SCHEDULED,pre,Scheduled
+401877498,2026-12-19,2026-12-19T04:00Z,Kyoto,Okayama,STATUS_SCHEDULED,pre,Scheduled
